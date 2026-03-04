@@ -1,0 +1,4 @@
+/* App-level overrides — Tailwind handles all styling */
+#root {
+  min-height: 100vh;
+}
